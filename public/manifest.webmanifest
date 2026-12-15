@@ -1,0 +1,17 @@
+{
+  "name": "CRYPTORA — Password Security & Cybersecurity Intelligence",
+  "short_name": "CRYPTORA",
+  "description": "Smarter Passwords. Safer Digital Lives. Privacy-first local password analysis, cryptographic generation, breach checking, and education.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#0B1221",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
